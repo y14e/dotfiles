@@ -1,6 +1,6 @@
 // https://biomejs.dev/reference/configuration/
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.11/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
   "assist": {
     "actions": {
       "source": {
@@ -9,7 +9,8 @@
         "useSortedAttributes": "on",
         "useSortedInterfaceMembers": "on",
         "useSortedKeys": "on",
-        "useSortedPackageJson": "on"
+        "useSortedPackageJson": "on",
+        "useSortedProperties": "on"
       }
     }
   },

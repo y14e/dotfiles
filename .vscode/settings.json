@@ -1,7 +1,4 @@
 {
-  "[css][markdown][scss]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
-  },
   "css.validate": false,
   "editor.codeActionsOnSave": {
     "source.action.noDuplicateClasses.biome": "explicit",
@@ -9,12 +6,11 @@
     "source.action.useSortedInterfaceMembers.biome": "explicit",
     "source.action.useSortedKeys.biome": "explicit",
     "source.action.useSortedPackageJson.biome": "explicit",
-    "source.fixAll.biome": "explicit",
-    "source.fixAll.stylelint": "explicit",
+    "source.action.useSortedProperties.biome": "explicit",
+    "source.fixAll": "explicit",
     "source.organizeImports.biome": "explicit"
   },
   "editor.defaultFormatter": "biomejs.biome",
   "editor.formatOnSave": true,
-  "scss.validate": false,
-  "stylelint.validate": ["css", "scss"]
+  "scss.validate": false
 }
